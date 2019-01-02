@@ -8,6 +8,6 @@ We aim for this wiki to be a comprehensive guide on how to program the robot, so
 
 For setting up the development environment, start with `The IDE`
 
-If you want to learn the basics, start with `Setting up and OpMode`
+If you want to learn the basics, start with `Setting up an OpMode`
 
 If you want to see the neat little tricks we use, take a look at `Tips and Tricks`
