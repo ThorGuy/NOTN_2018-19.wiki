@@ -6,8 +6,8 @@ We aim for this wiki to be a comprehensive guide on how to program the robot, so
 
 \~\~\~\~\~\~\~\~\~\~\~\~\~\~\~\~\~\~\~\~
 
-For setting up the development environment, start with [Setting up an Opmode](https://github.com/ThorGuy/NOTN_2018-19/wiki/Home/)
+For setting up the development environment, start with [Setting up an Opmode](https://github.com/ThorGuy/NOTN_2018-19/wiki/The-IDE)
 
-If you want to learn the basics, start with [Setting up an Opmode](https://github.com/ThorGuy/NOTN_2018-19/wiki/Home/)
+If you want to learn the basics, start with [Setting up an Opmode](https://github.com/ThorGuy/NOTN_2018-19/wiki/Setting-up-an-Opmode)
 `Setting up an OpMode`
 If you want to see the neat little tricks we use, take a look at [Setting up an Opmode](https://github.com/ThorGuy/NOTN_2018-19/wiki/Home/)
